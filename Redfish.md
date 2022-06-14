@@ -3,6 +3,11 @@
 Redfish is an industry standard REST API. It supports standard HTTP methods, GET, PUT, PATCH, POST, and DELETE. It also supports HTML5 Server side eventing. Redfish standardized the REST API by providing a recommended REST endpoint layout along with the content of the different endpoint types, referred to as schemas. The following section details the schemas that will be supported by this fork. 
 See https://redfish.dmtf.org/ for more information. These schemas not already upstream should be in the process of being upstreamed.  
 
+## Resources
+
+https://github.com/openbmc/docs/blob/master/REDFISH-cheatsheet.md
+https://redfish.dmtf.org/essentials
+
 ## Supported Schemas
 ### FW1020.00
 This is intended to list the schemas we plan to support for P10. This list does not include collections.
