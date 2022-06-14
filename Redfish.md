@@ -9,6 +9,8 @@ See https://redfish.dmtf.org/ for more information. These schemas not already up
 
 [Developer Essentials](https://redfish.dmtf.org/essentials)
 
+https://www.dmtf.org/standards/redfish
+
 ## Supported Schemas
 ### FW1020.00
 This is intended to list the schemas we plan to support for P10. This list does not include collections.
