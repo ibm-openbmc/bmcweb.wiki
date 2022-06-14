@@ -5,8 +5,9 @@ See https://redfish.dmtf.org/ for more information. These schemas not already up
 
 ## Resources
 
-https://github.com/openbmc/docs/blob/master/REDFISH-cheatsheet.md
-https://redfish.dmtf.org/essentials
+[Cheatsheet](https://github.com/openbmc/docs/blob/master/REDFISH-cheatsheet.md)
+
+[Developer Essentials](https://redfish.dmtf.org/essentials)
 
 ## Supported Schemas
 ### FW1020.00
